@@ -1,0 +1,15 @@
+# 忽略所有 build 文件夹
+build/
+# 忽略编译产生的二进制文件
+*.o
+*.o.d
+*.bin
+*.om
+*.whl
+*.json
+output_data/
+# 忽略操作系统和编译器生成的杂物
+.DS_Store
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
